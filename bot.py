@@ -12,8 +12,8 @@ from datetime import datetime, timedelta
 API_ID = 21124241
 API_HASH = 'b7ddce3d3683f54be788fddae73fa468'
 BOT_TOKEN = '9027813241:AAEa9g6jqW006CLoQRD4Ju7yUbseiAQ-LYc'
-ADMIN_ID = [8421362535,774513383]
-CHECKER_API_URL = 'https://stormy-garden-01588-8026d49056eb.herokuapp.com/?5455122802569146|12|26|543&proxy=ca-mon.pvdata.host:8080:user:pass'
+ADMIN_ID = [8421362535,774513383,8646143770]
+CHECKER_API_URL = 'https://intense-ravine-51817-9b71e7a39be0.herokuapp.com'
 
 
 
