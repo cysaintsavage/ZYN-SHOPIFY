@@ -11,9 +11,9 @@ from datetime import datetime, timedelta
 
 API_ID = 21124241
 API_HASH = 'b7ddce3d3683f54be788fddae73fa468'
-BOT_TOKEN = '9027813241:AAEa9g6jqW006CLoQRD4Ju7yUbseiAQ-LYc'
+BOT_TOKEN = '8893820198:AAGH8wDrOv4Ejvxuj7yrRdv__vgYmJwcY-g'
 ADMIN_ID = [8421362535,774513383,8646143770]
-CHECKER_API_URL = 'https://notknownkei.up.railway.app/shopify?site=curlsmith.com&cc=5178059587749186|08|2028|591&proxy=1.2.3.4'
+CHECKER_API_URL = 'http://109.122.18.220:8099/'
 
 
 
