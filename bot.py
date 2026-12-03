@@ -13,7 +13,13 @@ API_ID = 21124241
 API_HASH = 'b7ddce3d3683f54be788fddae73fa468'
 BOT_TOKEN = '8893820198:AAGH8wDrOv4Ejvxuj7yrRdv__vgYmJwcY-g'
 ADMIN_ID = [8421362535,774513383,8646143770]
-CHECKER_API_URL = 'http://109.122.18.220:8099/'
+CHECKER_API_URL = [
+    "http://2.25.68.50:8181",
+    "http://2.25.68.55:8181",
+    "http://187.77.137.114:8181",
+    "http://187.127.214.93:8181",
+    "http://187.127.214.92:8181",
+]
 
 
 
