@@ -13,7 +13,7 @@ API_ID = 21124241
 API_HASH = 'b7ddce3d3683f54be788fddae73fa468'
 BOT_TOKEN = '9139817714:AAEUcV2atxxE5cLq4g7mxGVcEmquTdP-HeM'
 ADMIN_ID = [8421362535,774513383,8646143770]
-CHECKER_API_URL = "https://web-production-e6929.up.railway.app/shopify"
+CHECKER_API_URL = "http://otf.makamesco-tech.co.ke:9806/shopify"
  
 
 PREMIUM_USERS_FILE = "premium_users.txt"
